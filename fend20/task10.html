@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Highlight All Direct Children</title>
+  <style>
+    .child {
+      padding: 10px;
+      margin: 5px;
+      border: 1px solid #ccc;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="parent">
+    <div class="child">Child 1</div>
+    <div class="child">Child 2</div>
+    <div class="child">Child 3</div>
+  </div>
+
+  <script>
+    // Select the parent <div>
+    const parent = document.getElementById("parent");
+
+    // Loop through all direct children
+    for (let i = 0; i < parent.children.length; i++) {
+      parent.children[i].style.backgroundColor = "lightgreen";
+    }
+  </script>
+
+</body>
+</html>

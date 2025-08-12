@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Access Specific Child</title>
+</head>
+<body>
+
+  <ul id="myList">
+    <li>First item</li>
+    <li>Second item</li>
+    <li>Third item</li>
+    <li>Fourth item</li>
+  </ul>
+
+  <script>
+    // Select the parent <ul> element
+    const list = document.getElementById("myList");
+
+    // Access the third child (index 2, since it's zero-based)
+    const thirdItem = list.children[2];
+
+    // Change its font weight to bold
+    thirdItem.style.fontWeight = "bold";
+  </script>
+
+</body>
+</html>

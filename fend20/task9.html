@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Parent Traversing Chain</title>
+</head>
+<body>
+
+  <div id="outer">
+    <div>
+      <p>
+        <span id="deepSpan">Nested Text</span>
+      </p>
+    </div>
+  </div>
+
+  <script>
+    // Select the deeply nested <span>
+    const span = document.getElementById("deepSpan");
+
+    // Traverse up two levels
+    const parentLevel1 = span.parentElement;      
+    const parentLevel2 = parentLevel1.parentElement; 
+
+    // Example: change background color of the second-level parent
+    parentLevel2.style.backgroundColor = "lightgreen";
+  </script>
+
+</body>
+</html>

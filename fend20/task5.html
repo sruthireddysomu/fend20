@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Change First Child’s Text</title>
+</head>
+<body>
+
+  <div id="parent">
+    <p>Original first paragraph</p>
+    <p>Second paragraph</p>
+  </div>
+
+  <script>
+    // Select the parent element
+    const parent = document.getElementById("parent");
+
+    // Access the first element child
+    const firstChild = parent.children[0];
+
+    // Change its text content
+    firstChild.textContent = "Updated first paragraph!";
+  </script>
+
+</body>
+</html>

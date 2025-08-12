@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Change Last Child’s Style</title>
+  <style>
+    .box {
+      padding: 10px;
+      margin: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="container">
+    <div class="box">First Box</div>
+    <div class="box">Second Box</div>
+    <div class="box">Last Box</div>
+  </div>
+
+  <script>
+    // Select the parent element
+    const parent = document.getElementById("container");
+
+    // Access the last element child
+    const lastChild = parent.children[parent.children.length - 1];
+
+    // Apply a border style
+    lastChild.style.border = "2px solid red";
+  </script>
+
+</body>
+</html>

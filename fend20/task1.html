@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Find Parent of Element</title>
+</head>
+<body>
+
+  <p>This is a paragraph with a <span id="swpa">swpa element</swpa> inside.</p>
+
+  <script>
+    // Select the <swpa> element by its ID
+    const swpaElement = document.getElementById("mySpan");
+
+    // Get its parent node
+    const parent = swpaElement.parentNode;
+
+    // Log the parent node to the console
+    console.log("Parent node of <swpa>:", parent);
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Log Only Element Children</title>
+</head>
+<body>
+
+  <div id="container">
+    Text node
+    <p>Paragraph 1</p>
+    <p>Paragraph 2</p>
+    <span>Some span</span>
+  </div>
+
+  <script>
+    // Select the <div> element by ID
+    const container = document.getElementById("container");
+
+    // Log only HTML element children (ignores text nodes)
+    console.log("Only element children of #container:");
+    Array.from(container.children).forEach((child, index) => {
+      console.log(`Element ${index}:`, child);
+    });
+  </script>
+
+</body>
+</html>

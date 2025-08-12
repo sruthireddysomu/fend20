@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Style Parent Element</title>
+  <style>
+    ul {
+      padding: 10px;
+      border: 1px solid #ccc;
+    }
+    li {
+      margin: 5px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <ul id="myList">
+    <li id="targetItem">Item to target</li>
+    <li>Another item</li>
+  </ul>
+
+  <script>
+    // Select the <li> element
+    const liElement = document.getElementById("targetItem");
+
+    // Access its parent <ul> element
+    const ulElement = liElement.parentElement;
+
+    // Change the background color of the parent <ul>
+    ulElement.style.backgroundColor = "#f0f8ff"; 
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Log Child Nodes</title>
+</head>
+<body>
+
+  <div id="container">
+    Text node
+    <p>Paragraph 1</p>
+    <p>Paragraph 2</p>
+    <span>Some span</span>
+  </div>
+
+  <script>
+    // Select the <div> element by ID
+    const container = document.getElementById("container");
+
+    // Log all child nodes (includes text nodes, elements, comments, etc.)
+    console.log("All childNodes of #container:");
+    container.childNodes.forEach((node, index) => {
+      console.log(`Child ${index}:`, node);
+    });
+  </script>
+
+</body>
+</html>
